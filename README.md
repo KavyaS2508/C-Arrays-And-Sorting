@@ -20,10 +20,13 @@ CONCEPTS COVERED
 - Calculating Totals
 
 LANGUAGE USED
+
 C Programming
 
 PURPOSE
+
 To develop problem-solving skills and understand how arrays are used in practical applications.
 
 AUTHOR
+
 Kavya S
